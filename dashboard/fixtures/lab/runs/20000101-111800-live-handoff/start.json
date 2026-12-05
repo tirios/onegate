@@ -1,0 +1,18 @@
+{
+  "name": "20000101-111800-live-handoff",
+  "mode": "work",
+  "dir": "C:\\example\\channel\\live-handoff",
+  "model": "gpt-6.2-sol",
+  "model_asked": "gpt-6.2-sol",
+  "effort": "high",
+  "started": "2000-01-01T11:18:00",
+  "codex_version": "codex-cli 0.0.0-example",
+  "search": false,
+  "net": false,
+  "plan_usage": "weekly 18.5% used, resets Mon 03 Jan 11:01",
+  "claude": {
+    "session": "00000000-0000-4000-8000-000000000006",
+    "child": false,
+    "effort": "max"
+  }
+}

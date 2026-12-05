@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Your own policy files. Copy the .example.txt files beside them and edit the copies.
+cx/allowed_dirs.txt
+cx/never_open.txt
+# Fixtures a failed test run may leave behind.
+cx/example-cx-*/
+claude/example-agents-*/
+dashboard/tmp*/

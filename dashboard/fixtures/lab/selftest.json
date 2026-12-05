@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "when": "1999-12-31T22:30:00",
+  "codex_version": "codex-cli 0.0.0-example",
+  "flags_hash": "example",
+  "selftest_version": 1,
+  "results": {
+    "work": {
+      "outcome": "exit",
+      "seconds": 1,
+      "model": "gpt-6.2-sol",
+      "checks": {
+        "read_example": "pass"
+      },
+      "fenced": true
+    },
+    "check": {
+      "outcome": "exit",
+      "seconds": 1,
+      "model": "gpt-6.2-sol",
+      "checks": {
+        "read_example": "pass"
+      },
+      "fenced": true
+    }
+  }
+}

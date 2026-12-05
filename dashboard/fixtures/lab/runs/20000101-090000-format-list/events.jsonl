@@ -1,0 +1,81 @@
+{"type": "thread.started", "thread_id": "example-thread-02"}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "item_0", "type": "agent_message", "text": "I will check how the formatter handles list markers."}}
+{"type": "item.completed", "item": {"id": "item_1", "type": "web_search", "query": "Markdown list markers", "action": "search"}}
+{"type": "item.started", "item": {"id": "item_2", "type": "command_execution", "command": "python check_list.py", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_2", "type": "command_execution", "command": "python check_list.py", "aggregated_output": "Blank items keep a trailing space.", "exit_code": 1, "status": "failed"}}
+{"type": "item.completed", "item": {"id": "item_3", "type": "file_change", "changes": [{"path": "format_list.py", "kind": "update"}], "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_4", "type": "command_execution", "command": "python check_list.py dash-empty-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_4", "type": "command_execution", "command": "python check_list.py dash-empty-lf", "aggregated_output": "dash-empty-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_5", "type": "command_execution", "command": "python check_list.py dash-empty-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_5", "type": "command_execution", "command": "python check_list.py dash-empty-crlf", "aggregated_output": "dash-empty-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_6", "type": "command_execution", "command": "python check_list.py dash-empty-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_6", "type": "command_execution", "command": "python check_list.py dash-empty-eof", "aggregated_output": "dash-empty-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_7", "type": "command_execution", "command": "python check_list.py dash-single-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_7", "type": "command_execution", "command": "python check_list.py dash-single-lf", "aggregated_output": "dash-single-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_8", "type": "command_execution", "command": "python check_list.py dash-single-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_8", "type": "command_execution", "command": "python check_list.py dash-single-crlf", "aggregated_output": "dash-single-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_9", "type": "command_execution", "command": "python check_list.py dash-single-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_9", "type": "command_execution", "command": "python check_list.py dash-single-eof", "aggregated_output": "dash-single-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_10", "type": "command_execution", "command": "python check_list.py dash-double-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_10", "type": "command_execution", "command": "python check_list.py dash-double-lf", "aggregated_output": "dash-double-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_11", "type": "command_execution", "command": "python check_list.py dash-double-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_11", "type": "command_execution", "command": "python check_list.py dash-double-crlf", "aggregated_output": "dash-double-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_12", "type": "command_execution", "command": "python check_list.py dash-double-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_12", "type": "command_execution", "command": "python check_list.py dash-double-eof", "aggregated_output": "dash-double-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_13", "type": "command_execution", "command": "python check_list.py dash-tab-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_13", "type": "command_execution", "command": "python check_list.py dash-tab-lf", "aggregated_output": "dash-tab-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_14", "type": "command_execution", "command": "python check_list.py dash-tab-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_14", "type": "command_execution", "command": "python check_list.py dash-tab-crlf", "aggregated_output": "dash-tab-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_15", "type": "command_execution", "command": "python check_list.py dash-tab-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_15", "type": "command_execution", "command": "python check_list.py dash-tab-eof", "aggregated_output": "dash-tab-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_16", "type": "command_execution", "command": "python check_list.py star-empty-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_16", "type": "command_execution", "command": "python check_list.py star-empty-lf", "aggregated_output": "star-empty-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_17", "type": "command_execution", "command": "python check_list.py star-empty-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_17", "type": "command_execution", "command": "python check_list.py star-empty-crlf", "aggregated_output": "star-empty-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_18", "type": "command_execution", "command": "python check_list.py star-empty-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_18", "type": "command_execution", "command": "python check_list.py star-empty-eof", "aggregated_output": "star-empty-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_19", "type": "command_execution", "command": "python check_list.py star-single-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_19", "type": "command_execution", "command": "python check_list.py star-single-lf", "aggregated_output": "star-single-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_20", "type": "command_execution", "command": "python check_list.py star-single-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_20", "type": "command_execution", "command": "python check_list.py star-single-crlf", "aggregated_output": "star-single-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_21", "type": "command_execution", "command": "python check_list.py star-single-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_21", "type": "command_execution", "command": "python check_list.py star-single-eof", "aggregated_output": "star-single-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_22", "type": "command_execution", "command": "python check_list.py star-double-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_22", "type": "command_execution", "command": "python check_list.py star-double-lf", "aggregated_output": "star-double-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_23", "type": "command_execution", "command": "python check_list.py star-double-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_23", "type": "command_execution", "command": "python check_list.py star-double-crlf", "aggregated_output": "star-double-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_24", "type": "command_execution", "command": "python check_list.py star-double-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_24", "type": "command_execution", "command": "python check_list.py star-double-eof", "aggregated_output": "star-double-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_25", "type": "command_execution", "command": "python check_list.py star-tab-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_25", "type": "command_execution", "command": "python check_list.py star-tab-lf", "aggregated_output": "star-tab-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_26", "type": "command_execution", "command": "python check_list.py star-tab-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_26", "type": "command_execution", "command": "python check_list.py star-tab-crlf", "aggregated_output": "star-tab-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_27", "type": "command_execution", "command": "python check_list.py star-tab-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_27", "type": "command_execution", "command": "python check_list.py star-tab-eof", "aggregated_output": "star-tab-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_28", "type": "command_execution", "command": "python check_list.py number-empty-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_28", "type": "command_execution", "command": "python check_list.py number-empty-lf", "aggregated_output": "number-empty-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_29", "type": "command_execution", "command": "python check_list.py number-empty-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_29", "type": "command_execution", "command": "python check_list.py number-empty-crlf", "aggregated_output": "number-empty-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_30", "type": "command_execution", "command": "python check_list.py number-empty-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_30", "type": "command_execution", "command": "python check_list.py number-empty-eof", "aggregated_output": "number-empty-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_31", "type": "command_execution", "command": "python check_list.py number-single-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_31", "type": "command_execution", "command": "python check_list.py number-single-lf", "aggregated_output": "number-single-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_32", "type": "command_execution", "command": "python check_list.py number-single-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_32", "type": "command_execution", "command": "python check_list.py number-single-crlf", "aggregated_output": "number-single-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_33", "type": "command_execution", "command": "python check_list.py number-single-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_33", "type": "command_execution", "command": "python check_list.py number-single-eof", "aggregated_output": "number-single-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_34", "type": "command_execution", "command": "python check_list.py number-double-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_34", "type": "command_execution", "command": "python check_list.py number-double-lf", "aggregated_output": "number-double-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_35", "type": "command_execution", "command": "python check_list.py number-double-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_35", "type": "command_execution", "command": "python check_list.py number-double-crlf", "aggregated_output": "number-double-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_36", "type": "command_execution", "command": "python check_list.py number-double-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_36", "type": "command_execution", "command": "python check_list.py number-double-eof", "aggregated_output": "number-double-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_37", "type": "command_execution", "command": "python check_list.py number-tab-lf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_37", "type": "command_execution", "command": "python check_list.py number-tab-lf", "aggregated_output": "number-tab-lf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_38", "type": "command_execution", "command": "python check_list.py number-tab-crlf", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_38", "type": "command_execution", "command": "python check_list.py number-tab-crlf", "aggregated_output": "number-tab-crlf matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_39", "type": "command_execution", "command": "python check_list.py number-tab-eof", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_39", "type": "command_execution", "command": "python check_list.py number-tab-eof", "aggregated_output": "number-tab-eof matches the example.", "exit_code": 0, "status": "completed"}}
+{"type": "item.completed", "item": {"id": "item_40", "type": "agent_message", "text": "{\n  \"status\": \"done\",\n  \"summary\": \"Normalised spacing after list markers.\",\n  \"changed\": [\n    \"format_list.py\"\n  ],\n  \"checks\": [\n    {\n      \"command\": \"python check_list.py dash-empty-lf\",\n      \"result\": \"The empty item matches the example.\"\n    }\n  ],\n  \"not_done\": \"\",\n  \"assumptions\": \"\",\n  \"departures\": \"\",\n  \"unverified\": \"\",\n  \"question\": \"\",\n  \"notes\": \"Checked empty items, spaces and tabs with each line ending.\"\n}"}}
+{"type": "turn.completed", "usage": {"input_tokens": 118900, "cached_input_tokens": 34440, "output_tokens": 5576, "reasoning_output_tokens": 820}}

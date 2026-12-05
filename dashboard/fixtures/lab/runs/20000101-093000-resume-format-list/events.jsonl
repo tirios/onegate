@@ -1,0 +1,8 @@
+{"type": "thread.started", "thread_id": "example-thread-02"}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "item_0", "type": "agent_message", "text": "I will add the empty case."}}
+{"type": "item.completed", "item": {"id": "item_1", "type": "file_change", "changes": [{"path": "sample.md", "kind": "update"}], "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_2", "type": "command_execution", "command": "Get-Content sample.md", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_2", "type": "command_execution", "command": "Get-Content sample.md", "aggregated_output": "-", "exit_code": 0, "status": "completed"}}
+{"type": "item.completed", "item": {"id": "item_3", "type": "agent_message", "text": "Added the empty item to the sample list."}}
+{"type": "turn.completed", "usage": {"input_tokens": 11600, "cached_input_tokens": 3360, "output_tokens": 544, "reasoning_output_tokens": 80}}

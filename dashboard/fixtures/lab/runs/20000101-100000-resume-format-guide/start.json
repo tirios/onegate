@@ -1,0 +1,19 @@
+{
+  "name": "20000101-100000-resume-format-guide",
+  "mode": "work",
+  "dir": "C:\\example\\formatter",
+  "model": "gpt-6.2-sol",
+  "model_asked": "gpt-6.2-sol",
+  "effort": "high",
+  "started": "2000-01-01T10:00:00",
+  "codex_version": "codex-cli 0.0.0-example",
+  "search": false,
+  "net": false,
+  "plan_usage": "weekly 16% used, resets Mon 03 Jan 11:01",
+  "claude": {
+    "session": "00000000-0000-4000-8000-000000000001",
+    "child": false,
+    "effort": "max"
+  },
+  "resumed_from": "19991231-230000-format-guide"
+}

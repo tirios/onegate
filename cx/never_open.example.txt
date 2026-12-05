@@ -1,0 +1,19 @@
+# Paths no worker may read or write, even inside its job folder: one entry per line.
+# Blank lines and lines starting with # are ignored.
+#
+# An absolute path closes that file or folder and everything under it. A trailing * matches by
+# name prefix (C:\Users\you\projects\client-* closes every folder whose name starts client-).
+# An entry with no drive letter is a pattern. It is closed inside every job folder and --read
+# folder; start it with **/ to close matches at any depth.
+#
+# A closed path that does not exist when a job starts is not closed if it appears during the job,
+# and closed files can still be listed by name. Keep secrets out of job folders where you can.
+#
+# Copy this file to never_open.txt (beside cx.py, or in the folder named by CX_CONFIG),
+# then replace the examples with your own.
+
+# Secrets that sometimes live inside projects:
+**/*.pem
+**/*.pfx
+# A folder of private material inside a project:
+C:\Users\you\projects\example-app\private

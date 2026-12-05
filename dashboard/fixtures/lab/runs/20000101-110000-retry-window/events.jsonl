@@ -1,0 +1,10 @@
+{"type": "thread.started", "thread_id": "example-thread-04"}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "item_0", "type": "agent_message", "text": "I will inspect the queue before checking the handoff."}}
+{"type": "item.started", "item": {"id": "item_1", "type": "command_execution", "command": "Get-Content queue.md", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_1", "type": "command_execution", "command": "Get-Content queue.md", "aggregated_output": "Queue ready.", "exit_code": 0, "status": "completed"}}
+{"type": "item.completed", "item": {"id": "item_2", "type": "file_change", "changes": [{"path": "handoff.md", "kind": "add"}], "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_3", "type": "command_execution", "command": "Get-Content handoff.md", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_3", "type": "command_execution", "command": "Get-Content handoff.md", "aggregated_output": "Handoff ready.", "exit_code": 0, "status": "completed"}}
+{"type": "item.completed", "item": {"id": "item_4", "type": "agent_message", "text": "## Done\n\nRecorded the handoff in `handoff.md`.\n\n## Checked\n\nThe local queue is ready."}}
+{"type": "turn.completed", "usage": {"input_tokens": 14500, "cached_input_tokens": 4200, "output_tokens": 680, "reasoning_output_tokens": 100}}

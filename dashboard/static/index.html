@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Claude ⇄ Codex · Channel dashboard</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css">
+  <script defer src="/static/usage.js"></script>
+  <script defer src="/static/growth.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header class="topbar"><div class="top-inner">
+    <div class="brand">Claude <span>⇄</span> Codex</div>
+    <span id="mode-chip" class="mode"><i></i><b>LIVE</b></span>
+    <button id="motion" class="switch" aria-pressed="true">Motion</button>
+    <div class="stats">
+      <span class="stat" id="selftest"></span><span class="stat" id="allowance"></span>
+      <span class="stat" id="runs-stat"></span><span class="stat" id="tokens-stat"></span>
+    </div>
+  </div></header>
+  <main>
+    <section class="channel-section" aria-labelledby="channel-heading">
+      <div class="section-head">
+        <h1 id="channel-heading">The channel</h1>
+        <span class="connection"><i class="dot" id="connection-dot"></i><span id="connection">Connecting</span></span>
+      </div>
+      <div class="channel panel" id="channel">
+        <div class="channel-meta"><span class="signal-label" id="transmission">Waiting for state</span>
+          <span class="clock"><span class="micro">Elapsed</span><b id="elapsed">00:00</b></span></div>
+        <div class="organism" id="organism">
+          <canvas id="growth" tabindex="0" role="group" aria-label="Channel growth" aria-describedby="growth-help growth-readout"></canvas>
+          <span id="growth-help" class="sr-only">Use left and right arrows to inspect runs, up and down for steps, waits and checks, and Enter to open the conversation.</span>
+          <div class="nucleus-label claude-label"><span class="role">Coordinator</span><strong>Claude</strong><span class="node-info" id="claude-info"></span><span class="node-clock" id="brief-age"></span></div>
+          <div class="nucleus-label codex-label"><span class="role">Worker</span><strong>Codex</strong><span class="node-info" id="codex-info"></span><span class="node-clock" id="codex-state"></span></div>
+          <div id="growth-readout" class="growth-readout" role="status" hidden></div>
+        </div>
+        <div class="growth-trails"><div class="trail" id="hero-checks"></div>
+          <div class="bud-key" aria-label="Step bud colours"><span>Command</span><span>File</span><span>Search</span><span>Message</span></div>
+          <div class="trail" id="hero-steps"></div></div>
+        <div class="channel-foot"><span id="hero-status">Waiting for the lab</span><span id="wait-band" hidden></span></div>
+        <div class="pulse-strip"><span id="pulse-caption">Activity · last 30 min</span><canvas id="pulse" aria-label="Events per ten seconds"></canvas><span id="pulse-rate"></span></div>
+      </div>
+    </section>
+    <section aria-labelledby="usage-heading">
+      <div class="section-head"><h2 id="usage-heading">Model usage</h2><span class="muted" id="usage-day"></span></div>
+      <div class="usage-main"><article class="panel usage-panel stream-panel">
+        <div class="row-top"><h3>Token stream</h3><span class="micro">Tokens per run</span></div>
+        <div class="day-total"><strong id="day-tokens">0</strong><span>tokens today</span></div>
+        <div id="token-chart"></div><div id="token-legend" class="band-key"></div>
+      </article><div id="model-cards"></div></div>
+      <div class="usage-lower"><article class="panel usage-panel"><h3>Weekly allowance</h3><div id="plan-chart"></div></article>
+        <article class="panel usage-panel"><h3>Hand-back size</h3><div id="word-chart"></div></article>
+        <article class="panel usage-panel"><h3>Claude sessions</h3><div id="session-list"></div></article></div>
+    </section>
+    <section aria-labelledby="today-heading">
+      <div class="section-head"><div class="title-line"><h2 id="today-heading">Today</h2><span id="day" class="muted"></span></div>
+        <div class="legend"><span class="sol">Sol</span><span class="astra">Astra</span><span class="waiting">Wait</span><span class="checked">Claude check</span><button class="switch" id="whole-day" aria-pressed="false">Whole day</button></div>
+      </div>
+      <div class="timeline panel" id="timeline"></div>
+    </section>
+    <div class="workspace">
+      <section class="run-column" aria-labelledby="runs-heading">
+        <div class="section-head"><h2 id="runs-heading">Runs</h2><div class="filters" aria-label="Filter runs">
+          <button aria-pressed="true">All</button><button aria-pressed="false">Work</button>
+          <button aria-pressed="false">Check</button><button aria-pressed="false">Failed</button>
+        </div></div>
+        <div id="run-list" class="run-list"></div>
+      </section>
+      <section class="detail-column" aria-labelledby="detail-heading">
+        <div class="section-head"><h2 id="detail-heading">Conversation</h2><span id="detail-mode" class="muted"></span></div>
+        <article class="panel detail"><header id="detail-header"></header>
+          <div id="detail-body"><p class="empty">Select a run to inspect its handoff.</p></div>
+        </article>
+      </section>
+    </div>
+    <footer><div id="model-stats"></div><div id="throttle-stats"></div><div id="lab-info"></div></footer>
+  </main>
+</body>
+</html>

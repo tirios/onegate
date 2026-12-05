@@ -1,0 +1,35 @@
+{
+  "name": "20000101-100000-resume-format-guide",
+  "mode": "work",
+  "dir": "C:\\example\\formatter",
+  "model": "gpt-6.2-sol",
+  "model_asked": "gpt-6.2-sol",
+  "effort": "high",
+  "started": "2000-01-01T10:00:00",
+  "codex_version": "codex-cli 0.0.0-example",
+  "search": false,
+  "net": false,
+  "plan_usage": "weekly 16% used, resets Mon 03 Jan 11:01",
+  "claude": {
+    "session": "00000000-0000-4000-8000-000000000001",
+    "child": false,
+    "effort": "max"
+  },
+  "resumed_from": "19991231-230000-format-guide",
+  "outcome": "exit",
+  "exit_code": 0,
+  "completed": true,
+  "thread": "example-thread-01",
+  "seconds": 42,
+  "ended": "2000-01-01T10:00:42",
+  "usage": {
+    "input_tokens": 8700,
+    "cached_input_tokens": 2520,
+    "output_tokens": 408,
+    "reasoning_output_tokens": 60
+  },
+  "commands": 1,
+  "commands_failed": 0,
+  "changed": 1,
+  "waits": []
+}

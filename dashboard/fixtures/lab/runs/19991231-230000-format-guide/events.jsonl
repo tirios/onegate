@@ -1,0 +1,7 @@
+{"type": "thread.started", "thread_id": "example-thread-01"}
+{"type": "turn.started"}
+{"type": "item.completed", "item": {"id": "item_0", "type": "file_change", "changes": [{"path": "guide.md", "kind": "add"}], "status": "completed"}}
+{"type": "item.started", "item": {"id": "item_1", "type": "command_execution", "command": "Get-Content guide.md", "status": "in_progress"}}
+{"type": "item.completed", "item": {"id": "item_1", "type": "command_execution", "command": "Get-Content guide.md", "aggregated_output": "Use one space after a dash.", "exit_code": 0, "status": "completed"}}
+{"type": "item.completed", "item": {"id": "item_2", "type": "agent_message", "text": "Added a spacing example to the guide."}}
+{"type": "turn.completed", "usage": {"input_tokens": 8700, "cached_input_tokens": 2520, "output_tokens": 408, "reasoning_output_tokens": 60}}

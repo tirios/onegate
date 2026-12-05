@@ -1,0 +1,94 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "summary",
+    "changed",
+    "checks",
+    "not_done",
+    "assumptions",
+    "departures",
+    "unverified",
+    "question",
+    "notes"
+  ],
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "done",
+        "partial",
+        "blocked",
+        "failed"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 400,
+      "description": "What was achieved, in at most about 60 words."
+    },
+    "changed": {
+      "type": "array",
+      "maxItems": 30,
+      "items": {
+        "type": "string",
+        "maxLength": 160
+      },
+      "description": "Paths created, changed or removed."
+    },
+    "checks": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "command",
+          "result"
+        ],
+        "properties": {
+          "command": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "result": {
+            "type": "string",
+            "maxLength": 160
+          }
+        }
+      },
+      "description": "Each check run and its result in one line."
+    },
+    "not_done": {
+      "type": "string",
+      "maxLength": 400,
+      "description": "What the brief asked for that was not done, or empty."
+    },
+    "assumptions": {
+      "type": "string",
+      "maxLength": 400,
+      "description": "What was assumed instead of asked, or empty."
+    },
+    "departures": {
+      "type": "string",
+      "maxLength": 400,
+      "description": "Where the work departed from the brief, and why, or empty."
+    },
+    "unverified": {
+      "type": "string",
+      "maxLength": 400,
+      "description": "Claims made that were not verified, or empty."
+    },
+    "question": {
+      "type": "string",
+      "maxLength": 400,
+      "description": "One blocker or question for the coordinator, or empty."
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 14000,
+      "description": "The audit trail in Markdown: what was done and why, decisions, dead ends, evidence. Kept on disk; the coordinator reads it only when needed."
+    }
+  }
+}

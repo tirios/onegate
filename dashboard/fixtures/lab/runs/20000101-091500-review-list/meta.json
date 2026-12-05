@@ -1,0 +1,34 @@
+{
+  "name": "20000101-091500-review-list",
+  "mode": "check",
+  "dir": "C:\\example\\todo",
+  "model": "gpt-6.2-astra",
+  "model_asked": "gpt-6.2-astra",
+  "effort": "medium",
+  "started": "2000-01-01T09:15:00",
+  "codex_version": "codex-cli 0.0.0-example",
+  "search": false,
+  "net": false,
+  "plan_usage": "weekly 13% used, resets Mon 03 Jan 11:01",
+  "claude": {
+    "session": "00000000-0000-4000-8000-000000000003",
+    "child": true,
+    "effort": "max"
+  },
+  "outcome": "exit",
+  "exit_code": 0,
+  "completed": true,
+  "thread": "example-thread-03",
+  "seconds": 95,
+  "ended": "2000-01-01T09:16:35",
+  "usage": {
+    "input_tokens": 8700,
+    "cached_input_tokens": 2520,
+    "output_tokens": 408,
+    "reasoning_output_tokens": 60
+  },
+  "commands": 1,
+  "commands_failed": 0,
+  "changed": 0,
+  "waits": []
+}

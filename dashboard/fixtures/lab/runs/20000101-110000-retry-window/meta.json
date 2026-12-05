@@ -1,0 +1,37 @@
+{
+  "name": "20000101-110000-retry-window",
+  "mode": "work",
+  "dir": "C:\\example\\channel\\retry-window",
+  "model": "gpt-6.2-sol",
+  "model_asked": "gpt-6.2-sol",
+  "effort": "high",
+  "started": "2000-01-01T11:00:00",
+  "codex_version": "codex-cli 0.0.0-example",
+  "search": false,
+  "net": false,
+  "plan_usage": "weekly 18.5% used, resets Mon 03 Jan 11:01",
+  "claude": {
+    "session": "00000000-0000-4000-8000-000000000004",
+    "child": false,
+    "effort": "max"
+  },
+  "outcome": "exit",
+  "exit_code": 0,
+  "completed": true,
+  "thread": "example-thread-04",
+  "seconds": 401,
+  "ended": "2000-01-01T11:06:41",
+  "usage": {
+    "input_tokens": 14500,
+    "cached_input_tokens": 4200,
+    "output_tokens": 680,
+    "reasoning_output_tokens": 100
+  },
+  "commands": 2,
+  "commands_failed": 0,
+  "changed": 1,
+  "waits": [
+    "OpenAI asked for a 282 s wait (429 Too Many Requests) on gpt-6.2-sol",
+    "OpenAI asked for a 96 s wait (429 Too Many Requests) on gpt-6.2-sol"
+  ]
+}

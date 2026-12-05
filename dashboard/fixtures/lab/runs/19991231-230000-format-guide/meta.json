@@ -1,0 +1,34 @@
+{
+  "name": "19991231-230000-format-guide",
+  "mode": "work",
+  "dir": "C:\\example\\formatter",
+  "model": "gpt-6.2-sol",
+  "model_asked": "gpt-6.2-sol",
+  "effort": "high",
+  "started": "1999-12-31T23:00:00",
+  "codex_version": "codex-cli 0.0.0-example",
+  "search": false,
+  "net": false,
+  "plan_usage": "weekly 10% used, resets Mon 03 Jan 11:01",
+  "claude": {
+    "session": "00000000-0000-4000-8000-000000000001",
+    "child": false,
+    "effort": "max"
+  },
+  "outcome": "exit",
+  "exit_code": 0,
+  "completed": true,
+  "thread": "example-thread-01",
+  "seconds": 65,
+  "ended": "1999-12-31T23:01:05",
+  "usage": {
+    "input_tokens": 8700,
+    "cached_input_tokens": 2520,
+    "output_tokens": 408,
+    "reasoning_output_tokens": 60
+  },
+  "commands": 1,
+  "commands_failed": 0,
+  "changed": 1,
+  "waits": []
+}

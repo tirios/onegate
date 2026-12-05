@@ -1,0 +1,2 @@
+# Check out text files with LF endings everywhere, so fixtures stay byte-identical to their generator.
+* text=auto eol=lf

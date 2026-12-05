@@ -1,0 +1,18 @@
+{
+  "name": "20000101-110900-timeout-check",
+  "mode": "check",
+  "dir": "C:\\example\\channel\\timeout-check",
+  "model": "gpt-6.2-astra",
+  "model_asked": "gpt-6.2-astra",
+  "effort": "high",
+  "started": "2000-01-01T11:09:00",
+  "codex_version": "codex-cli 0.0.0-example",
+  "search": false,
+  "net": false,
+  "plan_usage": "weekly 18.5% used, resets Mon 03 Jan 11:01",
+  "claude": {
+    "session": "00000000-0000-4000-8000-000000000005",
+    "child": true,
+    "effort": "max"
+  }
+}

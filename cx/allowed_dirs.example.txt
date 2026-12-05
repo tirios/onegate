@@ -1,0 +1,12 @@
+# Where a job folder may be: one absolute folder per line. Blank lines and lines starting with # are ignored.
+# A job folder must sit strictly inside one of these folders, never be one of them.
+# cx.py always refuses AppData and the dot-folders under your home folder, its own folder,
+# its config folder and its lab, whatever this list says.
+#
+# Copy this file to allowed_dirs.txt (beside cx.py, or in the folder named by CX_CONFIG),
+# then replace the examples with your own folders.
+
+# A scratch folder for trying the wrapper out:
+C:\Users\you\codex-scratch
+# The folder that holds your projects:
+C:\Users\you\projects

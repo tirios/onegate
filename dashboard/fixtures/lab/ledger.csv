@@ -1,0 +1,8 @@
+ended,run,mode,model,effort,seconds,input_tokens,cached_input_tokens,output_tokens,reasoning_output_tokens,outcome
+1999-12-31T23:01:05,19991231-230000-format-guide,work,gpt-6.2-sol,high,65,8700,2520,408,60,exit
+2000-01-01T09:04:00,20000101-090000-format-list,work,gpt-6.2-sol,high,240,118900,34440,5576,820,exit
+2000-01-01T09:16:35,20000101-091500-review-list,check,gpt-6.2-astra,medium,95,8700,2520,408,60,exit
+2000-01-01T09:30:48,20000101-093000-resume-format-list,work,gpt-6.2-sol,high,48,11600,3360,544,80,exit
+2000-01-01T10:00:42,20000101-100000-resume-format-guide,work,gpt-6.2-sol,high,42,8700,2520,408,60,exit
+2000-01-01T11:06:41,20000101-110000-retry-window,work,gpt-6.2-sol,high,401,14500,4200,680,100,exit
+2000-01-01T11:11:00,20000101-110900-timeout-check,check,gpt-6.2-astra,high,120,5800,1680,272,40,timeout
