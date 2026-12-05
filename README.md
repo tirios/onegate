@@ -28,7 +28,7 @@ In short: the worker works in a locked room, and the gate, not the worker, says 
 
 The Antigravity CLI (Gemini) is planned as a second worker. The gate is the same for every worker.
 
-It started as a side project: a way to move builds, sweeps and independent checks off one subscription's allowance and onto another's, without the controller reading everything back.
+onegate is a personal side project. It is not affiliated with, funded by or endorsed by any employer or other organisation. It started as a way to move builds, sweeps and independent checks off one subscription's allowance and onto another's, without the controller reading everything back.
 
 The short receipt and follow-ups by explicit session id follow [PeterSR/claude-code-codex-subagent](https://github.com/PeterSR/claude-code-codex-subagent). [docs/evidence.md](docs/evidence.md) lists the other designs and studies it draws on.
 
